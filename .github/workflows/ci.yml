@@ -70,7 +70,9 @@ jobs:
 
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-concurrency 16 "*.md" "docs/**/*.md" ".github/**/*.md"
+          # Low concurrency + retries: github.com intermittently answers bursts
+          # with 503 (seen on the first run); the links themselves are valid.
+          args: --no-progress --max-concurrency 4 --max-retries 5 --retry-wait-time 3 "*.md" "docs/**/*.md" ".github/**/*.md"
           fail: true
 
   tech-debt-scan:
