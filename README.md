@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="cognitive-os — Cognitive OS v3.0 — Universal AI agent operating system specification. 16-section cognitive architecture for Claude" width="100%" />
+</p>
+
 # Cognitive OS — AI Agent Operating System & Multi-Harness Specification
 
 [![CI](https://github.com/aegntic/cognitive-os/actions/workflows/ci.yml/badge.svg)](https://github.com/aegntic/cognitive-os/actions/workflows/ci.yml)
