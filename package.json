@@ -37,7 +37,7 @@
     "node": ">=22.12.0"
   },
   "dependencies": {
-    "context.dev": "^2.8.0"
+    "context.dev": "^3.48.0"
   },
   "overrides": {
     "micromark-extension-math": {
